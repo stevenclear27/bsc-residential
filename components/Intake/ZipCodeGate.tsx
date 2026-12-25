@@ -7,7 +7,56 @@ interface ZipCodeGateProps {
 }
 
 // Operational Radius locked to the active service area
-const VALID_ZIP_CODES = ["46011", "46012", "46013", "46016", "46017", "47356"];
+// Operational Radius — Madison, Hancock, Hamilton, & I-69 Corridor
+const VALID_ZIP_CODES = [
+  // Madison County (Anderson, Pendleton, Ingalls, Lapel, Markleville, Alexandria, Frankton, Elwood, Summitville)
+  "46011",
+  "46012",
+  "46013",
+  "46016",
+  "46017",
+  "46064",
+  "46048",
+  "46051",
+  "46056",
+  "46001",
+  "46044",
+  "46036",
+  "46070",
+
+  // Hancock County (Fortville, McCordsville, Greenfield, New Palestine)
+  "46040",
+  "46055",
+  "46140",
+  "46163",
+
+  // Hamilton County (Fishers, Noblesville, Carmel, Westfield, Cicero)
+  "46037",
+  "46038",
+  "46060",
+  "46062",
+  "46032",
+  "46033",
+  "46074",
+  "46034",
+
+  // East / I-69 Corridor (Middletown, Daleville, Yorktown, Muncie)
+  "47356",
+  "47334",
+  "47396",
+  "47302",
+  "47303",
+  "47304",
+  "47305",
+
+  // NE Indianapolis (Geist, Castleton, Lawrence, Broad Ripple, Nora)
+  "46236",
+  "46256",
+  "46250",
+  "46226",
+  "46220",
+  "46240",
+];
 
 export default function ZipCodeGate({ onVerified }: ZipCodeGateProps) {
   const [inputZip, setInputZip] = useState("");
